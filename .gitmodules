@@ -16,3 +16,9 @@
 [submodule "ComfyUI-Video-Depth-Anything"]
 	path = ComfyUI-Video-Depth-Anything
 	url = https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything
+[submodule "ComfyUI-Sharp"]
+	path = ComfyUI-Sharp
+	url = https://github.com/PozzettiAndrea/ComfyUI-Sharp
+[submodule "ComfyUI-GeometryPack"]
+	path = ComfyUI-GeometryPack
+	url = https://github.com/PozzettiAndrea/ComfyUI-GeometryPack
