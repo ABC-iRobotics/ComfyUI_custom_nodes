@@ -22,6 +22,3 @@
 [submodule "ComfyUI-GeometryPack"]
 	path = ComfyUI-GeometryPack
 	url = https://github.com/PozzettiAndrea/ComfyUI-GeometryPack
-[submodule "ComfyUI-H3-Toolkit"]
-	path = ComfyUI-H3-Toolkit
-	url = https://github.com/wordbrew/ComfyUI-H3-Toolkit
