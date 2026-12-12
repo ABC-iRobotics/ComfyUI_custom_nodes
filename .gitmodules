@@ -22,3 +22,6 @@
 [submodule "ComfyUI-GeometryPack"]
 	path = ComfyUI-GeometryPack
 	url = https://github.com/PozzettiAndrea/ComfyUI-GeometryPack
+[submodule "ComfyUI-H3-Motion-Context"]
+	path = ComfyUI-H3-Motion-Context
+	url = https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context
