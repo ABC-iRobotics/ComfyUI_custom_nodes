@@ -25,3 +25,6 @@
 [submodule "ComfyUI-H3-Motion-Context"]
 	path = ComfyUI-H3-Motion-Context
 	url = https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context
+[submodule "geiru_context_suite"]
+	path = geiru_context_suite
+	url = https://github.com/roycho87/geiru_context_suite
